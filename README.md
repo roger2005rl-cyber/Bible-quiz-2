@@ -1,1 +1,0 @@
-# Bible-quiz-2
